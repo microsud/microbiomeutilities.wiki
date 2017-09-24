@@ -1,6 +1,6 @@
 # Pipeline  
 
-In all cases, the first thing that needs to be done is to check the quality of your data. For this, the `microbiomeutilities` package provides a single function called **run_microbiome_pipeline** that puts together `base`, `phyloseq` R package functions to provide the user with data qc visualisation. In addition, this function saves outputs in following folder:  
+In all cases, the first thing that needs to be done is to check the quality of your data. For this, the **microbiomeutilities** package provides a single function called `run_microbiome_pipeline` that puts together `base`, `phyloseq` R package functions to provide the user with data qc visualisation. In addition, this function saves outputs in following folder:  
 
 1. **QC**  
 2. **AlphaDiversity**  
