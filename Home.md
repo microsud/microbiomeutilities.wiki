@@ -1,6 +1,6 @@
 Welcome to the microbiomeutilities wiki!
 
-Install **microbiomeutilities**   
+# Install **microbiomeutilities**   
 
 ```
 install.packages("devtools")
@@ -8,9 +8,8 @@ devtools::install_github("microsud/microbiomeutilities")
 
 ```
 Usually installing **microbiome**, **phyloseq** will cover dependencies as these are part of [BioC](https://bioconductor.org/).  
-# Other packages you need to install are:   
+## Other packages you need to install are:   
 
-```
 There are many packages that are useful for overall analysis and I will list a few here. **Not** all are required for running **microbiomeutilites** but they may be required for more thorough analysis.  
 
 ```
