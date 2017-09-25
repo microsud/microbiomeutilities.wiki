@@ -1,6 +1,6 @@
 # Heatmap
 
-Many time heatmaps are used in microbiome data analysis.  The function `microbiome_heatmap` uses input as phyloseq object and employs **pheatmap** for creating pretty heatmaps.  
+Many times heatmaps are used in microbiome data analysis.  The function `microbiome_heatmap` uses input as phyloseq object and employs **pheatmap** for creating pretty heatmaps.  
 
 The example data is from [Halfvarson J et al 2017: Dynamics of the human gut microbiome in inflammatory bowel disease](https://www.nature.com/articles/nmicrobiol20174).   
 
