@@ -15,7 +15,6 @@ pseq <- DynamicsIBD
 pseq.rare <- rarefy_even_depth(pseq, sample.size = 14000)
 p <- microbiome_heatmap(pseq.rare, subset_otu = 10, 
                         VariableA = "ibd_subtype", 
-                        VariableB = "diagnosis_full",
                         heatcolors = NA)
 print(p)
 
