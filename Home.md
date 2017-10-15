@@ -7,11 +7,9 @@ install.packages("devtools")
 devtools::install_github("microsud/microbiomeutilities")
 ```
 ## Template  
-There is also a Rmarkdown template which can be accessed by installing [**microbiometemplate**](https://github.com/microsud/microbiometemplate) R package.
-```
-install.packages("devtools")
-devtools::install_github("microsud/microbiometemplate")
-```
+There is also a Rmarkdown template which can be accessed via the RMarkdown template section.  
+ 
+![](https://github.com/microsud/microbiometemplate/blob/master/inst/microbiometemplategif.gif)  
 
 Usually installing **microbiome**, **phyloseq** will cover dependencies as these are part of [BioC](https://bioconductor.org/).  
 ## Other packages you need to install are:   
